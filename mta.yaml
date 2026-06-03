@@ -1,0 +1,20 @@
+_schema-version: "3.2"
+ID: supplierportal
+version: 1.0.0
+
+modules:
+
+  - name: cis-approuter
+    type: approuter.nodejs
+    path: approuter
+    requires:
+      - name: cis-xsuaa
+
+resources:
+
+  - name: cis-xsuaa
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: xsuaa
+      service-plan: application
+      path: xs-security.json    
