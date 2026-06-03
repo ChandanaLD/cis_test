@@ -4,11 +4,23 @@ version: 1.0.0
 
 modules:
 
+  - name: cis-ui
+    type: html5
+    path: .
+    build-parameters:
+      builder: custom
+      commands:
+        - npm install
+        - npm run build
+      build-result: approuter/resources
+      supported-platforms: []
+
   - name: cis-approuter
     type: approuter.nodejs
     path: approuter
     requires:
       - name: cis-xsuaa
+
 
 resources:
 
@@ -17,4 +29,4 @@ resources:
     parameters:
       service: xsuaa
       service-plan: application
-      path: xs-security.json    
+      path: xs-security.json 

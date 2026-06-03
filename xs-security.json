@@ -15,5 +15,31 @@
         "$XSAPPNAME.User"
       ]
     }
+  ],
+  "attributes": [
+    {
+      "name": "Groups",
+      "description": "User Groups",
+      "valueType": "string",
+      "valueRequired": false
+    },
+    {
+      "name": "login_name",
+      "description": "Login Name",
+      "valueType": "string",
+      "valueRequired": false
+    },
+    {
+      "name": "user_uuid",
+      "description": "User UUID",
+      "valueType": "string",
+      "valueRequired": false
+    },
+    {
+      "name": "type",
+      "description": "User Type",
+      "valueType": "string",
+      "valueRequired": false
+    }
   ]
 }
